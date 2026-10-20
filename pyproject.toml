@@ -54,8 +54,22 @@ select = ["E", "F", "I"]
 [tool.ruff.format]
 docstring-code-format = true
 
+[tool.check-manifest]
+ignore = [
+    ".pre-commit-config.yaml",
+    ".python-version",
+    "CHANGELOG.md",
+    "tests/**",
+    "uv.lock",
+]
+
+[tool.codespell]
+skip = ".git"
+check-hidden = true
+
 [dependency-groups]
 dev = [
+    "pre-commit>=4.6.2",
     "pytest>=8.0",
     "pytest-cov>=6.0",
     "ruff>=0.16.3",
