@@ -1,7 +1,7 @@
 # pymcms
 
 [![Python uv CI](https://github.com/znamlab/pymcms/actions/workflows/python-uv-ci.yml/badge.svg?branch=main)](https://github.com/znamlab/pymcms/actions/workflows/python-uv-ci.yml)
-[![Private PyPI](https://github.com/znamlab/pymcms/actions/workflows/gitlab-pypi-publish.yml/badge.svg)](https://github.com/znamlab/pymcms/actions/workflows/gitlab-pypi-publish.yml)
+[![Private PyPI](https://github.com/znamlab/pymcms/actions/workflows/release.yml/badge.svg)](https://github.com/znamlab/pymcms/actions/workflows/release.yml)
 
 Wrapper to interact with MCMS API
 
